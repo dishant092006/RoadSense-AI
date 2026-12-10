@@ -1,0 +1,463 @@
+model,year,state,actual,predicted
+Persistence,2020,Andaman and Nicobar Islands,141,230.0
+Persistence,2020,Andhra Pradesh,19509,21992.0
+Persistence,2020,Arunachal Pradesh,134,237.0
+Persistence,2020,Assam,6595,8350.0
+Persistence,2020,Bihar,8639,10007.0
+Persistence,2020,Chandigarh,159,305.0
+Persistence,2020,Chhattisgarh,11656,13899.0
+Persistence,2020,Delhi,4178,5610.0
+Persistence,2020,Goa,2375,3440.0
+Persistence,2020,Gujarat,13398,17046.0
+Persistence,2020,Haryana,9431,10944.0
+Persistence,2020,Himachal Pradesh,2239,2873.0
+Persistence,2020,Jharkhand,4405,5217.0
+Persistence,2020,Karnataka,34178,40658.0
+Persistence,2020,Kerala,27877,41111.0
+Persistence,2020,Lakshadweep,1,1.0
+Persistence,2020,Madhya Pradesh,45266,50669.0
+Persistence,2020,Maharashtra,24971,32925.0
+Persistence,2020,Manipur,432,672.0
+Persistence,2020,Meghalaya,214,482.0
+Persistence,2020,Mizoram,53,62.0
+Persistence,2020,Nagaland,500,358.0
+Persistence,2020,Odisha,9817,11064.0
+Persistence,2020,Puducherry,969,1392.0
+Persistence,2020,Punjab,5203,6348.0
+Persistence,2020,Rajasthan,19114,23480.0
+Persistence,2020,Sikkim,138,162.0
+Persistence,2020,Tamil Nadu,49844,62685.0
+Persistence,2020,Telangana,19172,21570.0
+Persistence,2020,Tripura,466,655.0
+Persistence,2020,Uttar Pradesh,34243,42572.0
+Persistence,2020,Uttarakhand,1041,1352.0
+Persistence,2020,West Bengal,10863,12658.0
+Persistence,2021,Andaman and Nicobar Islands,115,141.0
+Persistence,2021,Andhra Pradesh,21556,19509.0
+Persistence,2021,Arunachal Pradesh,283,134.0
+Persistence,2021,Assam,7411,6595.0
+Persistence,2021,Bihar,9553,8639.0
+Persistence,2021,Chandigarh,208,159.0
+Persistence,2021,Chhattisgarh,12375,11656.0
+Persistence,2021,Delhi,4720,4178.0
+Persistence,2021,Goa,2849,2375.0
+Persistence,2021,Gujarat,15186,13398.0
+Persistence,2021,Haryana,9933,9431.0
+Persistence,2021,Himachal Pradesh,2404,2239.0
+Persistence,2021,Jharkhand,4728,4405.0
+Persistence,2021,Karnataka,34647,34178.0
+Persistence,2021,Kerala,33296,27877.0
+Persistence,2021,Lakshadweep,4,1.0
+Persistence,2021,Madhya Pradesh,48877,45266.0
+Persistence,2021,Maharashtra,29477,24971.0
+Persistence,2021,Manipur,366,432.0
+Persistence,2021,Meghalaya,245,214.0
+Persistence,2021,Mizoram,69,53.0
+Persistence,2021,Nagaland,746,500.0
+Persistence,2021,Odisha,10983,9817.0
+Persistence,2021,Puducherry,1049,969.0
+Persistence,2021,Punjab,5871,5203.0
+Persistence,2021,Rajasthan,20951,19114.0
+Persistence,2021,Sikkim,155,138.0
+Persistence,2021,Tamil Nadu,55682,49844.0
+Persistence,2021,Telangana,21315,19172.0
+Persistence,2021,Tripura,479,466.0
+Persistence,2021,Uttar Pradesh,37729,34243.0
+Persistence,2021,Uttarakhand,1405,1041.0
+Persistence,2021,West Bengal,11937,10863.0
+LinearRegression,2020,Andaman and Nicobar Islands,141,207.5208306914501
+LinearRegression,2020,Andhra Pradesh,19509,19666.342608619438
+LinearRegression,2020,Arunachal Pradesh,134,199.53471781907865
+LinearRegression,2020,Assam,6595,8445.536469561343
+LinearRegression,2020,Bihar,8639,10388.209246190852
+LinearRegression,2020,Chandigarh,159,294.69704740024827
+LinearRegression,2020,Chhattisgarh,11656,13931.782121908303
+LinearRegression,2020,Delhi,4178,4762.3479906567045
+LinearRegression,2020,Goa,2375,3188.0459773333187
+LinearRegression,2020,Gujarat,13398,15432.182970056907
+LinearRegression,2020,Haryana,9431,10668.630175970244
+LinearRegression,2020,Himachal Pradesh,2239,2651.0182030780543
+LinearRegression,2020,Jharkhand,4405,5051.216126349433
+LinearRegression,2020,Karnataka,34178,39675.4729748054
+LinearRegression,2020,Kerala,27877,41982.06781070638
+LinearRegression,2020,Lakshadweep,1,0.0
+LinearRegression,2020,Madhya Pradesh,45266,49987.131864307274
+LinearRegression,2020,Maharashtra,24971,30309.923303771844
+LinearRegression,2020,Manipur,432,738.5008758711283
+LinearRegression,2020,Meghalaya,214,559.7404605254051
+LinearRegression,2020,Mizoram,53,70.42968849070348
+LinearRegression,2020,Nagaland,500,290.562492074343
+LinearRegression,2020,Odisha,9817,10878.54685320445
+LinearRegression,2020,Puducherry,969,1199.990428822788
+LinearRegression,2020,Punjab,5203,6273.069435638161
+LinearRegression,2020,Rajasthan,19114,25106.929878706414
+LinearRegression,2020,Sikkim,138,145.14062301858576
+LinearRegression,2020,Tamil Nadu,49844,58382.11234152144
+LinearRegression,2020,Telangana,19172,20951.822844014834
+LinearRegression,2020,Tripura,466,751.4731016158621
+LinearRegression,2020,Uttar Pradesh,34243,42575.7465282181
+LinearRegression,2020,Uttarakhand,1041,1243.3506816753325
+LinearRegression,2020,West Bengal,10863,12613.97829343742
+LinearRegression,2021,Andaman and Nicobar Islands,115,0.0
+LinearRegression,2021,Andhra Pradesh,21556,13522.081977363918
+LinearRegression,2021,Arunachal Pradesh,283,0.0
+LinearRegression,2021,Assam,7411,4165.418697658266
+LinearRegression,2021,Bihar,9553,7062.967032525258
+LinearRegression,2021,Chandigarh,208,0.0
+LinearRegression,2021,Chhattisgarh,12375,8458.304320210365
+LinearRegression,2021,Delhi,4720,1236.6087357611596
+LinearRegression,2021,Goa,2849,579.5398930992324
+LinearRegression,2021,Gujarat,15186,6470.073278808645
+LinearRegression,2021,Haryana,9933,6965.812815793854
+LinearRegression,2021,Himachal Pradesh,2404,1095.5665023402726
+LinearRegression,2021,Jharkhand,4728,3063.331741338776
+LinearRegression,2021,Karnataka,34647,23823.83862543852
+LinearRegression,2021,Kerala,33296,9712.238761970833
+LinearRegression,2021,Lakshadweep,4,0.0
+LinearRegression,2021,Madhya Pradesh,48877,36775.04819800187
+LinearRegression,2021,Maharashtra,29477,10801.749896188228
+LinearRegression,2021,Manipur,366,155.11142821074645
+LinearRegression,2021,Meghalaya,245,0.0
+LinearRegression,2021,Mizoram,69,48.76651064523139
+LinearRegression,2021,Nagaland,746,634.7221936902715
+LinearRegression,2021,Odisha,10983,7828.2162952159815
+LinearRegression,2021,Puducherry,1049,160.62252090341462
+LinearRegression,2021,Punjab,5871,3475.6811365757258
+LinearRegression,2021,Rajasthan,20951,14509.137995927094
+LinearRegression,2021,Sikkim,155,85.95441139831746
+LinearRegression,2021,Tamil Nadu,55682,26885.041810534494
+LinearRegression,2021,Telangana,21315,15076.564675593734
+LinearRegression,2021,Tripura,479,293.6433808262882
+LinearRegression,2021,Uttar Pradesh,37729,22246.66314284056
+LinearRegression,2021,Uttarakhand,1405,480.3538729083866
+LinearRegression,2021,West Bengal,11937,8231.199912964525
+Ridge_alpha_1,2020,Andaman and Nicobar Islands,141,642.0657623813058
+Ridge_alpha_1,2020,Andhra Pradesh,19509,20304.687057346167
+Ridge_alpha_1,2020,Arunachal Pradesh,134,641.4713422572495
+Ridge_alpha_1,2020,Assam,6595,8453.464467156744
+Ridge_alpha_1,2020,Bihar,8639,10174.5480542013
+Ridge_alpha_1,2020,Chandigarh,159,719.600092483206
+Ridge_alpha_1,2020,Chhattisgarh,11656,13721.921258277158
+Ridge_alpha_1,2020,Delhi,4178,5378.820888840764
+Ridge_alpha_1,2020,Goa,2375,3595.9497254736143
+Ridge_alpha_1,2020,Gujarat,13398,15927.326764090047
+Ridge_alpha_1,2020,Haryana,9431,10750.412848565476
+Ridge_alpha_1,2020,Himachal Pradesh,2239,3069.059195876858
+Ridge_alpha_1,2020,Jharkhand,4405,5334.724304569574
+Ridge_alpha_1,2020,Karnataka,34178,38781.8920010748
+Ridge_alpha_1,2020,Kerala,27877,40114.79530570903
+Ridge_alpha_1,2020,Lakshadweep,1,433.39409952798087
+Ridge_alpha_1,2020,Madhya Pradesh,45266,48487.78630349291
+Ridge_alpha_1,2020,Maharashtra,24971,30604.42254601149
+Ridge_alpha_1,2020,Manipur,432,1107.3661631167433
+Ridge_alpha_1,2020,Meghalaya,214,931.3876317742724
+Ridge_alpha_1,2020,Mizoram,53,496.6494605204425
+Ridge_alpha_1,2020,Nagaland,500,742.4606079284858
+Ridge_alpha_1,2020,Odisha,9817,10908.678931542858
+Ridge_alpha_1,2020,Puducherry,969,1669.3575559035835
+Ridge_alpha_1,2020,Punjab,5203,6458.885183718768
+Ridge_alpha_1,2020,Rajasthan,19114,23645.45928713736
+Ridge_alpha_1,2020,Sikkim,138,579.859757082244
+Ridge_alpha_1,2020,Tamil Nadu,49844,58203.51119361174
+Ridge_alpha_1,2020,Telangana,19172,20731.051789991136
+Ridge_alpha_1,2020,Tripura,466,1105.6901966568385
+Ridge_alpha_1,2020,Uttar Pradesh,34243,41088.68583530578
+Ridge_alpha_1,2020,Uttarakhand,1041,1671.6493988012317
+Ridge_alpha_1,2020,West Bengal,10863,12499.541500040692
+Ridge_alpha_1,2021,Andaman and Nicobar Islands,115,290.33851690877964
+Ridge_alpha_1,2021,Andhra Pradesh,21556,17451.424135764668
+Ridge_alpha_1,2021,Arunachal Pradesh,283,275.81782005524656
+Ridge_alpha_1,2021,Assam,7411,6073.107602796406
+Ridge_alpha_1,2021,Bihar,9553,8195.95341208224
+Ridge_alpha_1,2021,Chandigarh,208,297.70679457852566
+Ridge_alpha_1,2021,Chhattisgarh,12375,10753.777405884404
+Ridge_alpha_1,2021,Delhi,4720,3563.1567035981843
+Ridge_alpha_1,2021,Goa,2849,2115.53980678291
+Ridge_alpha_1,2021,Gujarat,15186,11578.82663513776
+Ridge_alpha_1,2021,Haryana,9933,8715.62755573219
+Ridge_alpha_1,2021,Himachal Pradesh,2404,2097.0238894295107
+Ridge_alpha_1,2021,Jharkhand,4728,4132.7827740589855
+Ridge_alpha_1,2021,Karnataka,34647,30871.881602142777
+Ridge_alpha_1,2021,Kerala,33296,23845.99876099651
+Ridge_alpha_1,2021,Lakshadweep,4,184.42168967764155
+Ridge_alpha_1,2021,Madhya Pradesh,48877,41766.532806543604
+Ridge_alpha_1,2021,Maharashtra,29477,21268.182683115825
+Ridge_alpha_1,2021,Manipur,366,558.5882921185184
+Ridge_alpha_1,2021,Meghalaya,245,347.9917710278296
+Ridge_alpha_1,2021,Mizoram,69,234.90073592095177
+Ridge_alpha_1,2021,Nagaland,746,672.7600594142605
+Ridge_alpha_1,2021,Odisha,10983,9172.999842192592
+Ridge_alpha_1,2021,Puducherry,1049,947.6927397730142
+Ridge_alpha_1,2021,Punjab,5871,4840.983550126801
+Ridge_alpha_1,2021,Rajasthan,20951,17832.555922320713
+Ridge_alpha_1,2021,Sikkim,155,304.5395498797534
+Ridge_alpha_1,2021,Tamil Nadu,55682,43265.098488241354
+Ridge_alpha_1,2021,Telangana,21315,17669.91970418521
+Ridge_alpha_1,2021,Tripura,479,612.0878425379906
+Ridge_alpha_1,2021,Uttar Pradesh,37729,30796.97183974846
+Ridge_alpha_1,2021,Uttarakhand,1405,1067.976431706531
+Ridge_alpha_1,2021,West Bengal,11937,10081.756516353506
+Ridge_alpha_100,2020,Andaman and Nicobar Islands,141,10278.09555346252
+Ridge_alpha_100,2020,Andhra Pradesh,19509,15608.371522152367
+Ridge_alpha_100,2020,Arunachal Pradesh,134,10279.774311779349
+Ridge_alpha_100,2020,Assam,6595,12269.423342216176
+Ridge_alpha_100,2020,Bihar,8639,12676.438898827448
+Ridge_alpha_100,2020,Chandigarh,159,10296.51620997733
+Ridge_alpha_100,2020,Chhattisgarh,11656,13629.88548733536
+Ridge_alpha_100,2020,Delhi,4178,11595.20340515257
+Ridge_alpha_100,2020,Goa,2375,11064.613958815675
+Ridge_alpha_100,2020,Gujarat,13398,14397.396148324131
+Ridge_alpha_100,2020,Haryana,9431,12904.542690087372
+Ridge_alpha_100,2020,Himachal Pradesh,2239,10925.660344286778
+Ridge_alpha_100,2020,Jharkhand,4405,11500.552434660472
+Ridge_alpha_100,2020,Karnataka,34178,20188.665728855376
+Ridge_alpha_100,2020,Kerala,27877,20304.398321939232
+Ridge_alpha_100,2020,Lakshadweep,1,10221.996313261927
+Ridge_alpha_100,2020,Madhya Pradesh,45266,22644.127255001637
+Ridge_alpha_100,2020,Maharashtra,24971,18288.42588898954
+Ridge_alpha_100,2020,Manipur,432,10386.697886333306
+Ridge_alpha_100,2020,Meghalaya,214,10340.137951255458
+Ridge_alpha_100,2020,Mizoram,53,10236.97945117359
+Ridge_alpha_100,2020,Nagaland,500,10309.368324750787
+Ridge_alpha_100,2020,Odisha,9817,12934.192686043581
+Ridge_alpha_100,2020,Puducherry,969,10562.5931068352
+Ridge_alpha_100,2020,Punjab,5203,11778.102893872714
+Ridge_alpha_100,2020,Rajasthan,19114,15983.160118090422
+Ridge_alpha_100,2020,Sikkim,138,10261.436010233127
+Ridge_alpha_100,2020,Tamil Nadu,49844,25581.364579113426
+Ridge_alpha_100,2020,Telangana,19172,15509.186259567312
+Ridge_alpha_100,2020,Tripura,466,10382.604766998586
+Ridge_alpha_100,2020,Uttar Pradesh,34243,20660.45796018608
+Ridge_alpha_100,2020,Uttarakhand,1041,10552.994487741204
+Ridge_alpha_100,2020,West Bengal,10863,13325.398224070821
+Ridge_alpha_100,2021,Andaman and Nicobar Islands,115,7449.683432795894
+Ridge_alpha_100,2021,Andhra Pradesh,21556,14470.5175834354
+Ridge_alpha_100,2021,Arunachal Pradesh,283,7447.13180889686
+Ridge_alpha_100,2021,Assam,7411,9795.035622049003
+Ridge_alpha_100,2021,Bihar,9553,10536.03112817981
+Ridge_alpha_100,2021,Chandigarh,208,7456.422091324974
+Ridge_alpha_100,2021,Chhattisgarh,12375,11631.199734696289
+Ridge_alpha_100,2021,Delhi,4720,8914.303905207753
+Ridge_alpha_100,2021,Goa,2849,8261.69423630201
+Ridge_alpha_100,2021,Gujarat,15186,12260.901356225004
+Ridge_alpha_100,2021,Haryana,9933,10821.20785254983
+Ridge_alpha_100,2021,Himachal Pradesh,2404,8211.22555623883
+Ridge_alpha_100,2021,Jharkhand,4728,8997.277876729195
+Ridge_alpha_100,2021,Karnataka,34647,19805.716315262882
+Ridge_alpha_100,2021,Kerala,33296,17547.850870755996
+Ridge_alpha_100,2021,Lakshadweep,4,7398.737277932412
+Ridge_alpha_100,2021,Madhya Pradesh,48877,23823.8002354699
+Ridge_alpha_100,2021,Maharashtra,29477,16465.915045784503
+Ridge_alpha_100,2021,Manipur,366,7555.96119832019
+Ridge_alpha_100,2021,Meghalaya,245,7477.044971908237
+Ridge_alpha_100,2021,Mizoram,69,7417.6550443326805
+Ridge_alpha_100,2021,Nagaland,746,7579.000510166364
+Ridge_alpha_100,2021,Odisha,10983,10960.705064701318
+Ridge_alpha_100,2021,Puducherry,1049,7750.252551434821
+Ridge_alpha_100,2021,Punjab,5871,9287.920438672098
+Ridge_alpha_100,2021,Rajasthan,20951,14347.321029438845
+Ridge_alpha_100,2021,Sikkim,155,7448.424899634089
+Ridge_alpha_100,2021,Tamil Nadu,55682,25492.280711407067
+Ridge_alpha_100,2021,Telangana,21315,14354.334015880588
+Ridge_alpha_100,2021,Tripura,479,7568.248078507267
+Ridge_alpha_100,2021,Uttar Pradesh,37729,19838.339391814367
+Ridge_alpha_100,2021,Uttarakhand,1405,7776.332876862437
+Ridge_alpha_100,2021,West Bengal,11937,11342.08281448973
+RandomForest_leaf_2,2020,Andaman and Nicobar Islands,141,227.99977128427122
+RandomForest_leaf_2,2020,Andhra Pradesh,19509,22142.02523544974
+RandomForest_leaf_2,2020,Arunachal Pradesh,134,227.99977128427122
+RandomForest_leaf_2,2020,Assam,6595,8639.273150793648
+RandomForest_leaf_2,2020,Bihar,8639,10629.400420634918
+RandomForest_leaf_2,2020,Chandigarh,159,277.75582948532934
+RandomForest_leaf_2,2020,Chhattisgarh,11656,13513.740968253966
+RandomForest_leaf_2,2020,Delhi,4178,5375.252746031745
+RandomForest_leaf_2,2020,Goa,2375,3436.5115714285707
+RandomForest_leaf_2,2020,Gujarat,13398,16580.14596825397
+RandomForest_leaf_2,2020,Haryana,9431,11033.786992063491
+RandomForest_leaf_2,2020,Himachal Pradesh,2239,3084.085960317459
+RandomForest_leaf_2,2020,Jharkhand,4405,5375.252746031745
+RandomForest_leaf_2,2020,Karnataka,34178,41671.102523809524
+RandomForest_leaf_2,2020,Kerala,27877,42557.339031746036
+RandomForest_leaf_2,2020,Lakshadweep,1,152.87569985569982
+RandomForest_leaf_2,2020,Madhya Pradesh,45266,50530.7376111111
+RandomForest_leaf_2,2020,Maharashtra,24971,36348.24989417989
+RandomForest_leaf_2,2020,Manipur,432,695.4671507936507
+RandomForest_leaf_2,2020,Meghalaya,214,538.2582513227514
+RandomForest_leaf_2,2020,Mizoram,53,152.87569985569982
+RandomForest_leaf_2,2020,Nagaland,500,407.3003068783068
+RandomForest_leaf_2,2020,Odisha,9817,11033.786992063491
+RandomForest_leaf_2,2020,Puducherry,969,1270.1722619047619
+RandomForest_leaf_2,2020,Punjab,5203,5738.339746031745
+RandomForest_leaf_2,2020,Rajasthan,19114,22500.73612433863
+RandomForest_leaf_2,2020,Sikkim,138,183.51314430014426
+RandomForest_leaf_2,2020,Tamil Nadu,49844,50530.7376111111
+RandomForest_leaf_2,2020,Telangana,19172,21626.894791005296
+RandomForest_leaf_2,2020,Tripura,466,695.4671507936507
+RandomForest_leaf_2,2020,Uttar Pradesh,34243,44619.24013492064
+RandomForest_leaf_2,2020,Uttarakhand,1041,1270.1722619047619
+RandomForest_leaf_2,2020,West Bengal,10863,12877.55687301587
+RandomForest_leaf_2,2021,Andaman and Nicobar Islands,115,149.58541645709525
+RandomForest_leaf_2,2021,Andhra Pradesh,21556,18160.233637566133
+RandomForest_leaf_2,2021,Arunachal Pradesh,283,149.58541645709525
+RandomForest_leaf_2,2021,Assam,7411,5870.510150793651
+RandomForest_leaf_2,2021,Bihar,9553,7808.922714285715
+RandomForest_leaf_2,2021,Chandigarh,208,150.66658047825928
+RandomForest_leaf_2,2021,Chhattisgarh,12375,10858.199984126986
+RandomForest_leaf_2,2021,Delhi,4720,3384.7171984126976
+RandomForest_leaf_2,2021,Goa,2849,2300.9817460317454
+RandomForest_leaf_2,2021,Gujarat,15186,12900.1165
+RandomForest_leaf_2,2021,Haryana,9933,9163.919873015873
+RandomForest_leaf_2,2021,Himachal Pradesh,2404,1838.6909338624346
+RandomForest_leaf_2,2021,Jharkhand,4728,3809.0045793650797
+RandomForest_leaf_2,2021,Karnataka,34647,29646.106052910072
+RandomForest_leaf_2,2021,Kerala,33296,22133.291611111115
+RandomForest_leaf_2,2021,Lakshadweep,4,141.54166777984656
+RandomForest_leaf_2,2021,Madhya Pradesh,48877,39936.6480079365
+RandomForest_leaf_2,2021,Maharashtra,29477,21920.348500000007
+RandomForest_leaf_2,2021,Manipur,366,385.7545168381957
+RandomForest_leaf_2,2021,Meghalaya,245,150.66658047825928
+RandomForest_leaf_2,2021,Mizoram,69,141.54166777984656
+RandomForest_leaf_2,2021,Nagaland,746,409.6397382464171
+RandomForest_leaf_2,2021,Odisha,10983,9302.138761904762
+RandomForest_leaf_2,2021,Puducherry,1049,525.575437926825
+RandomForest_leaf_2,2021,Punjab,5871,4410.290563492065
+RandomForest_leaf_2,2021,Rajasthan,20951,17042.092523809515
+RandomForest_leaf_2,2021,Sikkim,155,149.58541645709525
+RandomForest_leaf_2,2021,Tamil Nadu,55682,48449.27933333334
+RandomForest_leaf_2,2021,Telangana,21315,16887.786690476187
+RandomForest_leaf_2,2021,Tripura,479,388.4061835048624
+RandomForest_leaf_2,2021,Uttar Pradesh,37729,29634.97949735451
+RandomForest_leaf_2,2021,Uttarakhand,1405,954.1249322899324
+RandomForest_leaf_2,2021,West Bengal,11937,9729.413809523814
+RandomForest_leaf_5,2020,Andaman and Nicobar Islands,141,645.2966661155322
+RandomForest_leaf_5,2020,Andhra Pradesh,19509,29515.979659886892
+RandomForest_leaf_5,2020,Arunachal Pradesh,134,645.2966661155322
+RandomForest_leaf_5,2020,Assam,6595,10548.168906954646
+RandomForest_leaf_5,2020,Bihar,8639,11589.364842500581
+RandomForest_leaf_5,2020,Chandigarh,159,673.210316909183
+RandomForest_leaf_5,2020,Chhattisgarh,11656,13631.707728780972
+RandomForest_leaf_5,2020,Delhi,4178,5245.1567147558335
+RandomForest_leaf_5,2020,Goa,2375,3277.2038044679202
+RandomForest_leaf_5,2020,Gujarat,13398,16791.336089605335
+RandomForest_leaf_5,2020,Haryana,9431,11742.435953611694
+RandomForest_leaf_5,2020,Himachal Pradesh,2239,2780.9709612370766
+RandomForest_leaf_5,2020,Jharkhand,4405,5245.1567147558335
+RandomForest_leaf_5,2020,Karnataka,34178,38239.593920052655
+RandomForest_leaf_5,2020,Kerala,27877,38239.593920052655
+RandomForest_leaf_5,2020,Lakshadweep,1,645.2966661155322
+RandomForest_leaf_5,2020,Madhya Pradesh,45266,38239.593920052655
+RandomForest_leaf_5,2020,Maharashtra,24971,38239.593920052655
+RandomForest_leaf_5,2020,Manipur,432,1391.5820108078765
+RandomForest_leaf_5,2020,Meghalaya,214,1015.0784862213527
+RandomForest_leaf_5,2020,Mizoram,53,645.2966661155322
+RandomForest_leaf_5,2020,Nagaland,500,752.8182005070666
+RandomForest_leaf_5,2020,Odisha,9817,11742.435953611694
+RandomForest_leaf_5,2020,Puducherry,969,1940.538443652809
+RandomForest_leaf_5,2020,Punjab,5203,6640.632930191813
+RandomForest_leaf_5,2020,Rajasthan,19114,31055.362828477573
+RandomForest_leaf_5,2020,Sikkim,138,645.2966661155322
+RandomForest_leaf_5,2020,Tamil Nadu,49844,38239.593920052655
+RandomForest_leaf_5,2020,Telangana,19172,28543.565119001847
+RandomForest_leaf_5,2020,Tripura,466,1391.5820108078765
+RandomForest_leaf_5,2020,Uttar Pradesh,34243,38239.593920052655
+RandomForest_leaf_5,2020,Uttarakhand,1041,1940.538443652809
+RandomForest_leaf_5,2020,West Bengal,10863,12623.50550123074
+RandomForest_leaf_5,2021,Andaman and Nicobar Islands,115,129.71919860437126
+RandomForest_leaf_5,2021,Andhra Pradesh,21556,17862.243953336965
+RandomForest_leaf_5,2021,Arunachal Pradesh,283,129.71919860437126
+RandomForest_leaf_5,2021,Assam,7411,5848.522805623828
+RandomForest_leaf_5,2021,Bihar,9553,8248.496012082944
+RandomForest_leaf_5,2021,Chandigarh,208,129.71919860437126
+RandomForest_leaf_5,2021,Chhattisgarh,12375,10906.599092715276
+RandomForest_leaf_5,2021,Delhi,4720,3846.232120278959
+RandomForest_leaf_5,2021,Goa,2849,2463.2018843944734
+RandomForest_leaf_5,2021,Gujarat,15186,12709.737102143466
+RandomForest_leaf_5,2021,Haryana,9933,9692.508930895612
+RandomForest_leaf_5,2021,Himachal Pradesh,2404,2049.184073722574
+RandomForest_leaf_5,2021,Jharkhand,4728,4168.463135733291
+RandomForest_leaf_5,2021,Karnataka,34647,32893.79840608194
+RandomForest_leaf_5,2021,Kerala,33296,22616.439773435715
+RandomForest_leaf_5,2021,Lakshadweep,4,129.71919860437126
+RandomForest_leaf_5,2021,Madhya Pradesh,48877,41993.55169774071
+RandomForest_leaf_5,2021,Maharashtra,29477,21997.637671583867
+RandomForest_leaf_5,2021,Manipur,366,419.0299113064439
+RandomForest_leaf_5,2021,Meghalaya,245,142.55396171163432
+RandomForest_leaf_5,2021,Mizoram,69,129.71919860437126
+RandomForest_leaf_5,2021,Nagaland,746,523.6313935148672
+RandomForest_leaf_5,2021,Odisha,10983,9902.215489300173
+RandomForest_leaf_5,2021,Puducherry,1049,836.4309871609872
+RandomForest_leaf_5,2021,Punjab,5871,4523.674315886469
+RandomForest_leaf_5,2021,Rajasthan,20951,16722.79266007954
+RandomForest_leaf_5,2021,Sikkim,155,129.71919860437126
+RandomForest_leaf_5,2021,Tamil Nadu,55682,41993.55169774071
+RandomForest_leaf_5,2021,Telangana,21315,16722.79266007954
+RandomForest_leaf_5,2021,Tripura,479,454.8562878835705
+RandomForest_leaf_5,2021,Uttar Pradesh,37729,32893.79840608194
+RandomForest_leaf_5,2021,Uttarakhand,1405,1043.7475455470458
+RandomForest_leaf_5,2021,West Bengal,11937,10398.118004451686
+GradientBoosting,2020,Andaman and Nicobar Islands,141,690.7423672044671
+GradientBoosting,2020,Andhra Pradesh,19509,21998.965721666525
+GradientBoosting,2020,Arunachal Pradesh,134,690.7423672044671
+GradientBoosting,2020,Assam,6595,8388.319016969876
+GradientBoosting,2020,Bihar,8639,9999.71698936246
+GradientBoosting,2020,Chandigarh,159,690.7423672044671
+GradientBoosting,2020,Chhattisgarh,11656,13742.253990122394
+GradientBoosting,2020,Delhi,4178,5319.237919773506
+GradientBoosting,2020,Goa,2375,3568.7622396649854
+GradientBoosting,2020,Gujarat,13398,16798.109141858506
+GradientBoosting,2020,Haryana,9431,10906.499374444564
+GradientBoosting,2020,Himachal Pradesh,2239,3015.3855385023576
+GradientBoosting,2020,Jharkhand,4405,5319.237919773506
+GradientBoosting,2020,Karnataka,34178,40353.53164655355
+GradientBoosting,2020,Kerala,27877,40353.53164655355
+GradientBoosting,2020,Lakshadweep,1,690.7423672044671
+GradientBoosting,2020,Madhya Pradesh,45266,49897.748202078285
+GradientBoosting,2020,Maharashtra,24971,32644.87445885738
+GradientBoosting,2020,Manipur,432,917.6369139413554
+GradientBoosting,2020,Meghalaya,214,713.0170707283264
+GradientBoosting,2020,Mizoram,53,690.7423672044671
+GradientBoosting,2020,Nagaland,500,713.0170707283264
+GradientBoosting,2020,Odisha,9817,10906.499374444564
+GradientBoosting,2020,Puducherry,969,1570.3680682720067
+GradientBoosting,2020,Punjab,5203,6065.4761167362985
+GradientBoosting,2020,Rajasthan,19114,22532.941240384807
+GradientBoosting,2020,Sikkim,138,690.7423672044671
+GradientBoosting,2020,Tamil Nadu,49844,61370.768282258585
+GradientBoosting,2020,Telangana,19172,21998.965721666525
+GradientBoosting,2020,Tripura,466,917.6369139413554
+GradientBoosting,2020,Uttar Pradesh,34243,41918.0183454682
+GradientBoosting,2020,Uttarakhand,1041,1570.3680682720067
+GradientBoosting,2020,West Bengal,10863,12543.562588346062
+GradientBoosting,2021,Andaman and Nicobar Islands,115,696.7693639202558
+GradientBoosting,2021,Andhra Pradesh,21556,16862.254458764655
+GradientBoosting,2021,Arunachal Pradesh,283,696.7693639202558
+GradientBoosting,2021,Assam,7411,6081.794690221765
+GradientBoosting,2021,Bihar,9553,7570.999771575
+GradientBoosting,2021,Chandigarh,208,696.7693639202558
+GradientBoosting,2021,Chhattisgarh,12375,10890.767524896924
+GradientBoosting,2021,Delhi,4720,3586.345414513781
+GradientBoosting,2021,Goa,2849,2389.1382776541154
+GradientBoosting,2021,Gujarat,15186,12639.480369062085
+GradientBoosting,2021,Haryana,9933,9401.59598546151
+GradientBoosting,2021,Himachal Pradesh,2404,2389.1382776541154
+GradientBoosting,2021,Jharkhand,4728,3586.345414513781
+GradientBoosting,2021,Karnataka,34647,24658.702154946255
+GradientBoosting,2021,Kerala,33296,21661.750498964397
+GradientBoosting,2021,Lakshadweep,4,696.7693639202558
+GradientBoosting,2021,Madhya Pradesh,48877,37963.33118364991
+GradientBoosting,2021,Maharashtra,29477,21661.750498964397
+GradientBoosting,2021,Manipur,366,719.3952698796193
+GradientBoosting,2021,Meghalaya,245,696.7693639202558
+GradientBoosting,2021,Mizoram,69,696.7693639202558
+GradientBoosting,2021,Nagaland,746,719.3952698796193
+GradientBoosting,2021,Odisha,10983,9401.59598546151
+GradientBoosting,2021,Puducherry,1049,831.4993885467769
+GradientBoosting,2021,Punjab,5871,4545.484301225292
+GradientBoosting,2021,Rajasthan,20951,16862.254458764655
+GradientBoosting,2021,Sikkim,155,696.7693639202558
+GradientBoosting,2021,Tamil Nadu,55682,44333.69216934188
+GradientBoosting,2021,Telangana,21315,16862.254458764655
+GradientBoosting,2021,Tripura,479,719.3952698796193
+GradientBoosting,2021,Uttar Pradesh,37729,24658.702154946255
+GradientBoosting,2021,Uttarakhand,1405,1224.893792397217
+GradientBoosting,2021,West Bengal,11937,9401.59598546151

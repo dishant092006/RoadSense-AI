@@ -1,0 +1,31 @@
+{
+  "api": {
+    "/health": 200,
+    "/api/v1/states": 200,
+    "/api/v1/statistics?year=2022": 200,
+    "/api/v1/trends": 200,
+    "/api/v1/model-info": 200,
+    "/openapi.json": 200,
+    "/docs": 200
+  },
+  "dashboard": {
+    "overview": "rendered",
+    "Geographical Risk Analysis": "rendered",
+    "Risk Forecasting": "rendered",
+    "Model Performance Comparison": "rendered",
+    "page_errors": []
+  },
+  "forecast": {
+    "state": "Kerala",
+    "year": 2023,
+    "predicted_accidents": 43910.0,
+    "previous_accidents": 43910,
+    "lower_exploratory": 30566.7,
+    "upper_exploratory": 57253.3,
+    "model": "Persistence",
+    "model_version": "c481e84bc9fb",
+    "trained_through": 2022,
+    "uncertainty_note": "Exploratory pooled CV residual band, scaled by prior count; not calibrated confidence or guaranteed coverage.",
+    "notice": "Historical estimate. Not a live forecast, accident probability, or severity classification."
+  }
+}

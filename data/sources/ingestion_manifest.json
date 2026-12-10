@@ -1,0 +1,112 @@
+{
+  "source_id": "pib-morth-2042509",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2042509",
+  "sha256": "c46ad27bff85e6b2dac006f0d8d0c38af91873eb52d19860d1bdf8cab515551d",
+  "downloaded_at": "2026-12-07T16:40:01.493728+00:00",
+  "processed_sha256": "9201dd5b63e7ec190541f0f26d02aea8ec14d0a24325e4b6b25f69e561c03902",
+  "validated_at": "2026-12-07T16:40:01.640201+00:00",
+  "rows": 179,
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "published_totals_verified": {
+    "2018": {
+      "accidents": 470403,
+      "fatalities": 157593,
+      "injuries": 464715
+    },
+    "2019": {
+      "accidents": 456959,
+      "fatalities": 158984,
+      "injuries": 449360
+    },
+    "2020": {
+      "accidents": 372181,
+      "fatalities": 138383,
+      "injuries": 346747
+    },
+    "2021": {
+      "accidents": 412432,
+      "fatalities": 153972,
+      "injuries": 384448
+    },
+    "2022": {
+      "accidents": 461312,
+      "fatalities": 168491,
+      "injuries": 443366
+    }
+  },
+  "missing_values": {
+    "state": 0,
+    "year": 0,
+    "source_id": 0,
+    "accidents": 0,
+    "fatalities": 0,
+    "injuries": 0,
+    "forecast_eligible": 0,
+    "fatalities_per_100_accidents": 0
+  },
+  "forecast_regions": 33,
+  "outlier_policy": "Keep legitimate high counts; flag using per-year IQR only.",
+  "outliers": [
+    {
+      "state": "Madhya Pradesh",
+      "year": 2018,
+      "accidents": 51397
+    },
+    {
+      "state": "Tamil Nadu",
+      "year": 2018,
+      "accidents": 67279
+    },
+    {
+      "state": "Madhya Pradesh",
+      "year": 2019,
+      "accidents": 50669
+    },
+    {
+      "state": "Tamil Nadu",
+      "year": 2019,
+      "accidents": 62685
+    },
+    {
+      "state": "Madhya Pradesh",
+      "year": 2020,
+      "accidents": 45266
+    },
+    {
+      "state": "Tamil Nadu",
+      "year": 2020,
+      "accidents": 49844
+    },
+    {
+      "state": "Madhya Pradesh",
+      "year": 2021,
+      "accidents": 48877
+    },
+    {
+      "state": "Tamil Nadu",
+      "year": 2021,
+      "accidents": 55682
+    },
+    {
+      "state": "Kerala",
+      "year": 2022,
+      "accidents": 43910
+    },
+    {
+      "state": "Madhya Pradesh",
+      "year": 2022,
+      "accidents": 54432
+    },
+    {
+      "state": "Tamil Nadu",
+      "year": 2022,
+      "accidents": 64105
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Optional laptop orchestration: isolate ML dependencies from Airflow constraints.
+FROM apache/airflow:3.4.0-python3.12
+USER root
+RUN python -m venv /opt/roadsense-venv
+COPY requirements.lock.txt /tmp/roadsense-requirements.txt
+RUN /opt/roadsense-venv/bin/pip install --no-cache-dir -r /tmp/roadsense-requirements.txt
+COPY --chown=airflow:root . /opt/roadsense
+RUN mkdir -p /opt/roadsense/tracking /opt/roadsense/mlruns && chown -R airflow:root /opt/roadsense && chmod -R g+rwX /opt/roadsense
+USER airflow

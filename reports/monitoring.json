@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-12-07T16:43:10.199903+00:00",
+  "reference_year": 2021,
+  "current_year": 2022,
+  "matched_regions": 33,
+  "psi": 0.025030249104291788,
+  "ks_statistic": 0.09090909090909094,
+  "median_absolute_change_fraction": 0.13063958965769915,
+  "retraining_suggested": false,
+  "notes": "Descriptive annual cross-state comparison. Small, dependent samples; no causal interpretation or automatic promotion.",
+  "historical_backtest_mae": 1517.090909090909
+}

@@ -1,0 +1,14 @@
+.venv
+.browsers
+.git
+.pytest_cache
+**/__pycache__
+.env
+data/raw
+data/*.db
+mlruns
+mlflow.db*
+reports/browser
+reports/pytest-tmp
+reports/*.log
+notebooks

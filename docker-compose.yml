@@ -1,0 +1,79 @@
+name: roadsense
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: roadsense
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: roadsense
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U roadsense -d roadsense"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  bootstrap:
+    build: .
+    command: ["python", "-m", "pipelines.restore"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://roadsense:${POSTGRES_PASSWORD}@postgres:5432/roadsense
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      disable: true
+  api:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://roadsense:${POSTGRES_PASSWORD}@postgres:5432/roadsense
+      CORS_ORIGINS: http://localhost:8501,http://127.0.0.1:8501
+    depends_on:
+      bootstrap:
+        condition: service_completed_successfully
+  dashboard:
+    build: .
+    command: ["python", "-m", "streamlit", "run", "app/dashboard.py", "--server.address=0.0.0.0"]
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://roadsense:${POSTGRES_PASSWORD}@postgres:5432/roadsense
+    depends_on:
+      bootstrap:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+  airflow:
+    profiles: ["orchestration"]
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    command: standalone
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      ROADSENSE_PYTHON: /opt/roadsense-venv/bin/python
+      ROADSENSE_ROOT: /opt/roadsense
+      RETRAIN_ENABLED: ${RETRAIN_ENABLED:-false}
+      MLFLOW_TRACKING_URI: sqlite:////opt/roadsense/tracking/mlflow.db
+    volumes:
+      - airflow-home:/opt/airflow
+      - ./dags:/opt/airflow/dags:ro
+      - airflow-data:/opt/roadsense/data
+      - airflow-models:/opt/roadsense/models
+      - airflow-reports:/opt/roadsense/reports
+      - airflow-tracking:/opt/roadsense/tracking
+      - airflow-artifacts:/opt/roadsense/mlruns
+volumes:
+  postgres-data:
+  airflow-home:
+  airflow-data:
+  airflow-models:
+  airflow-reports:
+  airflow-tracking:
+  airflow-artifacts:

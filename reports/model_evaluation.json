@@ -1,0 +1,245 @@
+{
+  "run_id": "c481e84bc9fb",
+  "created_at": "2026-12-07T16:40:37.336430+00:00",
+  "task": "one-year state accident count forecasting",
+  "selected_model": "Persistence",
+  "selection_rule": "minimum expanding-window CV MAE; test excluded from selection",
+  "dataset_sha256": "9201dd5b63e7ec190541f0f26d02aea8ec14d0a24325e4b6b25f69e561c03902",
+  "trained_through": 2022,
+  "forecast_year": 2023,
+  "features": [
+    "state",
+    "lag_accidents"
+  ],
+  "eligible_states": [
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Lakshadweep",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "training_rows_for_evaluation": 99,
+  "serving_training_rows": 132,
+  "test_rows": 33,
+  "test_year": 2022,
+  "validation_years": [
+    2020,
+    2021
+  ],
+  "models": {
+    "Persistence": {
+      "cv_mae": 1873.5757575757575,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 2548.151515151515,
+          "rmse": 4303.783018778628,
+          "wape": 0.228987448974868
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 1199.0,
+          "rmse": 1989.576527197624,
+          "wape": 0.09731089708905963
+        }
+      ]
+    },
+    "LinearRegression": {
+      "cv_mae": 3705.7980335936145,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 2176.4524236943194,
+          "rmse": 3838.1319395166283,
+          "wape": 0.19558502912935954
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 5235.14364349291,
+          "rmse": 8794.726321683438,
+          "wape": 0.42488450737146227
+        }
+      ]
+    },
+    "Ridge_alpha_1": {
+      "cv_mae": 2255.360651741427,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 2174.4114094081165,
+          "rmse": 3416.9716089563103,
+          "wape": 0.19540161513221696
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 2336.3098940747373,
+          "rmse": 3872.0521316035138,
+          "wape": 0.18961502224391874
+        }
+      ]
+    },
+    "Ridge_alpha_100": {
+      "cv_mae": 8086.304158216409,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 8468.771128896973,
+          "rmse": 9846.847268425721,
+          "wape": 0.7610388492313895
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 7703.837187535844,
+          "rmse": 10109.075607918292,
+          "wape": 0.625243792950101
+        }
+      ]
+    },
+    "RandomForest_leaf_2": {
+      "cv_mae": 2381.1659710939894,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 2391.1652660151294,
+          "rmse": 4250.342075686808,
+          "wape": 0.21488001442863908
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 2371.1666761728493,
+          "rmse": 3806.4970861016877,
+          "wape": 0.19244400033866865
+        }
+      ]
+    },
+    "RandomForest_leaf_5": {
+      "cv_mae": 2806.715949006228,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 3417.666751282194,
+          "rmse": 5203.3249014330895,
+          "wape": 0.3071256894140379
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 2195.765146730262,
+          "rmse": 3905.2915882647862,
+          "wape": 0.17820840385755835
+        }
+      ]
+    },
+    "GradientBoosting": {
+      "cv_mae": 2755.3835967600853,
+      "folds": [
+        {
+          "year": 2020,
+          "train_rows": 33,
+          "validation_rows": 33,
+          "mae": 2514.1789025635353,
+          "rmse": 3997.4753153723373,
+          "wape": 0.22593452930141977
+        },
+        {
+          "year": 2021,
+          "train_rows": 66,
+          "validation_rows": 33,
+          "mae": 2996.5882909566353,
+          "rmse": 4936.063422407295,
+          "wape": 0.24320324837327958
+        }
+      ]
+    }
+  },
+  "test_metrics": {
+    "mae": 1517.090909090909,
+    "rmse": 2950.6483930475247,
+    "wape": 0.11011547344110854
+  },
+  "persistence_test_metrics": {
+    "mae": 1517.090909090909,
+    "rmse": 2950.6483930475247,
+    "wape": 0.11011547344110854
+  },
+  "error_band_fraction": 0.30387931034482757,
+  "error_band_nominal_quantile": 0.8,
+  "test_error_band_coverage": 0.8484848484848485,
+  "uncertainty_note": "Exploratory pooled CV residual band, scaled by prior count; not calibrated confidence or guaranteed coverage.",
+  "permutation_importance": [
+    {
+      "feature": "state",
+      "mae_increase": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "lag_accidents",
+      "mae_increase": 15467.909090909092,
+      "std": 1620.8667955641365
+    }
+  ],
+  "promotion_gate": {
+    "passed": true,
+    "rule": "CV MAE <= persistence; held-out MAE <= 110% of persistence; finite predictions",
+    "requires_explicit_promotion": true
+  },
+  "artifact_sha256": "1a82ea4e91cf407a308285c41f017856085512036b04c9d26215787b12d0bfb6",
+  "limitations": [
+    "Five annual observations per stable region; small panel.",
+    "COVID-era validation years create substantial regime shifts.",
+    "Historical forecast, not a current-year or individual safety prediction.",
+    "Counts measure reported burden, not exposure-adjusted risk."
+  ],
+  "mlflow_run_id": "dc575d732581417d875938a0ff678acf"
+}
